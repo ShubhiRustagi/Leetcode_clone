@@ -50,3 +50,26 @@ exploreBtn.addEventListener("click", function ()
         behavior: "smooth"
     });
 });
+
+//----------------------------end-------------------------------------
+
+// ================= NEWSLETTER =================
+
+const form = document.getElementById("newsletterForm");
+const email = document.getElementById("email");
+
+form.addEventListener("submit", function (event) {
+
+    event.preventDefault();
+
+    if (email.value === "") {
+        alert("Please enter your email.");
+    }
+    else {
+        alert("Subscribed Successfully!");
+        form.reset();
+    }
+
+});
+
+//---------------------end-------------------------------------------
