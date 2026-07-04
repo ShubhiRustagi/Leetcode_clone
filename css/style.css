@@ -334,3 +334,14 @@ footer a {
         margin-left: 0;
     }
 }
+
+
+/* FAQ */
+
+.faq-item p {
+    display: none;
+}
+
+.faq-item h3 {
+    cursor: pointer;
+}
