@@ -73,3 +73,27 @@ form.addEventListener("submit", function (event) {
 });
 
 //---------------------end-------------------------------------------
+
+// ================= COUNTER =================
+
+const counters = document.querySelectorAll(".counter");
+
+counters.forEach(function(counter){
+
+    let count = 0;
+
+    let target = counter.getAttribute("data-target");
+
+    let timer = setInterval(function(){
+
+        count++;
+
+        counter.innerText = count + "+";
+
+        if(count == target){
+            clearInterval(timer);
+        }
+
+    }, 5);
+
+});
