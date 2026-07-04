@@ -97,3 +97,26 @@ counters.forEach(function(counter){
     }, 5);
 
 });
+
+//---------------------------end-------------------------------------------
+
+// ================= FAQ =================
+
+const questions = document.querySelectorAll(".faq-item h3");
+
+questions.forEach(function(question){
+
+    question.addEventListener("click", function(){
+
+        const answer = question.nextElementSibling;
+
+        if(answer.style.display == "block"){
+            answer.style.display = "none";
+        }
+        else{
+            answer.style.display = "block";
+        }
+
+    });
+
+});
