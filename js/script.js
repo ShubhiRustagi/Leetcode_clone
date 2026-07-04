@@ -26,3 +26,27 @@ const challengeCards = document.querySelectorAll(".challenge-card");
 
 }
 );
+//------------------------------search end----------------------------------
+
+// ================= HERO BUTTONS =================
+
+const startBtn = document.getElementById("startBtn");
+
+   const exploreBtn = document.getElementById("exploreBtn");
+
+startBtn.addEventListener("click", function () 
+        {
+            document.getElementById("featured").scrollIntoView
+            (
+                   {
+               behavior: "smooth"
+    });
+});
+
+exploreBtn.addEventListener("click", function ()
+ {
+    document.getElementById("search").scrollIntoView(
+        {
+        behavior: "smooth"
+    });
+});
